@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrk"
+dynamic = ["version"]
+description = "Official exchange rates of the National Bank of Kazakhstan (KZT). Zero dependencies, sync and async."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Temirlan Yermukhan" }]
+requires-python = ">=3.10"
+keywords = ["kazakhstan", "tenge", "kzt", "exchange rates", "currency", "national bank", "nbrk", "nbk"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ytetemir-stack/nbrk"
+Issues = "https://github.com/ytetemir-stack/nbrk/issues"
+Changelog = "https://github.com/ytetemir-stack/nbrk/blob/main/CHANGELOG.md"
+
+[project.scripts]
+nbrk = "nbrk.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "nbrk.__version__" }
+
+[tool.setuptools.package-data]
+nbrk = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]

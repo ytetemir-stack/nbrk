@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rates>
+  <generator>nationalbank.kz</generator>
+  <title>Official exchange rates of National Bank of Republic Kazakhstan</title>
+  <link>https://nationalbank.kz</link>
+  <description>Official exchange rates of National Bank of Republic Kazakhstan</description>
+  <copyright>Copyright 2026, National Bank of the Republic of Kazakhstan</copyright>
+  <date>10.12.2026</date>
+  <item>
+    <fullname>ДОЛЛАР США</fullname>
+    <title>USD</title>
+    <description>500.00</description>
+    <quant>1</quant>
+    <index>UP</index>
+    <change>+1.50</change>
+  </item>
+  <item>
+    <fullname>ЕВРО</fullname>
+    <title>EUR</title>
+    <description>550.00</description>
+    <quant>1</quant>
+    <index>DOWN</index>
+    <change>-2.25</change>
+  </item>
+  <item>
+    <fullname>ЯПОНСКАЯ ИЕНА</fullname>
+    <title>JPY</title>
+    <description>33.40</description>
+    <quant>10</quant>
+    <index></index>
+    <change>0.00</change>
+  </item>
+  <item>
+    <fullname>БИТАЯ ЗАПИСЬ</fullname>
+    <title>XXX</title>
+    <description>н/д</description>
+    <quant>1</quant>
+    <change>0</change>
+  </item>
+</rates>
