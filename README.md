@@ -1,7 +1,7 @@
 # nbrk 🇰🇿
 
-[![PyPI](https://img.shields.io/pypi/v/nbrk)](https://pypi.org/project/nbrk/)
-[![Python](https://img.shields.io/pypi/pyversions/nbrk)](https://pypi.org/project/nbrk/)
+[![PyPI](https://img.shields.io/pypi/v/nbrk?cacheSeconds=3600)](https://pypi.org/project/nbrk/)
+[![Python](https://img.shields.io/pypi/pyversions/nbrk?cacheSeconds=3600)](https://pypi.org/project/nbrk/)
 [![CI](https://github.com/ytetemir-stack/nbrk/actions/workflows/ci.yml/badge.svg)](https://github.com/ytetemir-stack/nbrk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
