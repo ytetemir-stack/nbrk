@@ -16,6 +16,12 @@ Official exchange rates of the **National Bank of Kazakhstan** (Национал
 
 Data comes from the bank's public feed `nationalbank.kz/rss/get_rates.cfm`.
 
+## Demo
+
+[![nbrk in a terminal: today's rates, any date, conversion, Python API](https://raw.githubusercontent.com/ytetemir-stack/nbrk/main/docs/media/nbrk-demo.gif)](https://github.com/ytetemir-stack/nbrk/blob/main/docs/media/nbrk-demo.mp4)
+
+<sub>Real output of `nbrk` against the live National Bank feed, recorded on 23.12.2026. [MP4 version](https://github.com/ytetemir-stack/nbrk/blob/main/docs/media/nbrk-demo.mp4). Stills: [rates](https://raw.githubusercontent.com/ytetemir-stack/nbrk/main/docs/media/screen-0.jpg), [any date](https://raw.githubusercontent.com/ytetemir-stack/nbrk/main/docs/media/screen-1.jpg), [convert](https://raw.githubusercontent.com/ytetemir-stack/nbrk/main/docs/media/screen-2.jpg), [Python](https://raw.githubusercontent.com/ytetemir-stack/nbrk/main/docs/media/screen-3.jpg).</sub>
+
 ## Install
 
 ```bash
